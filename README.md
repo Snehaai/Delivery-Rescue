@@ -1,6 +1,5 @@
 # Delivery_Rescue
 RTO Project
-ScriptedByHer[2.0] | Theme: Building for Bharat with Agentic AI
 
 # Delivery Rescue — Agentic AI for Last-Mile Delivery
 ### Voice-to-GPS · Real-time Orchestration · Tier 2/3 India
@@ -26,10 +25,6 @@ ScriptedByHer[2.0] | Theme: Building for Bharat with Agentic AI
 13. [API Reference](#13-api-reference)
 14. [Demo Scenarios](#14-demo-scenarios)
 15. [Edge Cases Handled](#15-edge-cases-handled)
-
-
-*Switched to Grok due to credit limit.*
----
 
 ## 1. Project Overview
 
